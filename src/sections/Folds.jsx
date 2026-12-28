@@ -29,11 +29,11 @@ export default function Folds({ skin, from, calm }) {
   const ref = useRef(null), api = useRef(null);
   useEffect(() => {
     const cv = ref.current, gl = cv.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' });
-    if (!gl) { cv.remove(); return; }
+    if (!gl) { cv.classList.add('flat'); return; }
     const pr = gl.createProgram();
     for (const [type, src] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); gl.attachShader(pr, s); }
     gl.linkProgram(pr);
-    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.style.display = 'none'; return; }
+    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.classList.add('flat'); return; }
     gl.useProgram(pr);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
@@ -59,5 +59,5 @@ export default function Folds({ skin, from, calm }) {
   }, [calm]);
   const first = useRef(true);
   useEffect(() => { if (first.current) { first.current = false; return; } api.current?.(skin, from); }, [skin]);
-  return <canvas ref={ref} className="folds" aria-hidden="true" />;
+  return <canvas ref={ref} className="folds" aria-hidden="true" style={{ '--fold': tones(skin)[1][0] < rgb(skin[0])[0] ? 'rgba(0,0,0,.5)' : 'rgba(255,255,255,.5)' }} />;
 }

@@ -1,5 +1,8 @@
 .hero{position:relative;transition:background-color .45s,color .45s;background:var(--ground);color:var(--on);overflow:clip;isolation:isolate}
 .folds{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+/* No WebGL: the same folds as a slow CSS gradient */
+.folds.flat{background:linear-gradient(118deg,transparent 0 8%,var(--fold) 22%,transparent 38% 48%,var(--fold) 66%,transparent 84%) 0 0/220% 220%;animation:folds 26s ease-in-out infinite alternate}
+@keyframes folds{to{background-position:100% 60%}}
 .body{padding-top:38px;padding-bottom:110px;container-type:inline-size}
 .role{font-size:18px;font-weight:560;line-height:44px;padding-right:90px}
 .hero h1{margin-top:54px;font-size:11.1cqw;font-weight:680;line-height:.95;letter-spacing:-.04em;white-space:nowrap;margin-left:-.05em}
