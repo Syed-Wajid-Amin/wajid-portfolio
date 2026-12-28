@@ -1,0 +1,5 @@
+.askme ul{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;max-width:1000px}
+.askme button{position:relative;overflow:hidden;z-index:0;min-height:52px;padding:12px 22px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-size:18px;font-weight:560;cursor:pointer;text-align:start;transition:color .3s}
+.askme button::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .32s ease}
+.askme button:hover,.askme button:focus-visible{color:#fff}.askme button:hover::before,.askme button:focus-visible::before{transform:scaleX(1)}
+@media(max-width:767px){.askme button{font-size:16px;padding:10px 16px}}

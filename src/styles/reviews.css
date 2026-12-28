@@ -1,0 +1,11 @@
+.rh{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.loop{margin-top:36px;overflow:clip}
+.loop ul{display:flex;width:max-content;animation:loop 40s linear infinite}
+.loop:hover ul,.loop:focus-within ul{animation-play-state:paused}
+.loop li{width:360px;margin-right:24px}
+.loop video,.loop blockquote{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--ground);color:var(--on);margin:0;padding:0}
+.loop blockquote{display:grid;align-content:center;padding:28px;font-size:21px;line-height:1.45}
+.loop p{margin-top:12px;color:var(--mute)}.loop b{color:var(--ink)}
+@keyframes loop{to{transform:translateX(-50%)}}
+@media(max-width:767px){.loop li{width:270px;margin-right:16px}.loop blockquote{font-size:18px;padding:20px}}
+@media(prefers-reduced-motion:reduce){.loop{overflow-x:auto}}
