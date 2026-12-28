@@ -6,7 +6,7 @@ const parts = [
   ['Hero', 'The product stands between the two halves of the headline, with a button on each choice: shop all, or find a flavor.', 150, 'photo', 0],
   ['Category cards', 'Five tilted cards, each with a short line on what is inside.', 96, 'tilt', 5],
   ['Shop by state of mind', 'Wake up, lock in, wind down or give better. It helps shoppers who don\u2019t know a product name yet.', 84, 'four', 4],
-  ['Best sellers', 'A product slider with the sale badge, old price and new price on every card.', 84, 'grid', 5],
+  ['Best sellers', 'A product slider. Discounted cards show a sale badge, the old price and the new one.', 84, 'grid', 5],
   ['Tea banner', 'One promo with its own picture, text and link.', 64, 'promo', 1],
   ['Collections', 'Six collections from teas to apparel, and a link to everything.', 72, 'grid', 6]
 ];
