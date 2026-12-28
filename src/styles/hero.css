@@ -1,13 +1,12 @@
-.hero{position:relative;background:var(--ground);color:var(--on);overflow:clip;isolation:isolate}
-.wipe{position:absolute;inset:0;z-index:-1}
-.top{display:flex;align-items:center;gap:32px;padding-top:22px;padding-bottom:22px}
-.top .name{margin-right:auto;font-size:18px;font-weight:640;font-stretch:112%;text-decoration:none}
-.top nav{display:flex;gap:28px}.top nav a{text-decoration:none;padding:10px 0;font-weight:500;font-size:16px}.top nav a:hover{text-decoration:underline}
-.body{padding-top:30px;padding-bottom:110px}
-.hero h1{font-size:67px;font-weight:660}
-.mask{display:block;overflow:clip;overflow-clip-margin:.12em;padding-bottom:.08em}.mask>span{display:block}
-.say{display:grid;grid-template-columns:minmax(0,2.7fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:40px}
-.side p{font-size:18px;margin-bottom:20px;max-width:40ch}
+.hero{position:relative;transition:background-color .45s,color .45s;background:var(--ground);color:var(--on);overflow:clip;isolation:isolate}
+.folds{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.body{padding-top:38px;padding-bottom:110px;container-type:inline-size}
+.role{font-size:18px;font-weight:560;line-height:44px;padding-right:90px}
+.hero h1{margin-top:54px;font-size:11.1cqw;font-weight:680;line-height:.95;letter-spacing:-.04em;white-space:nowrap;margin-left:-.05em}
+.mask{display:inline-block;vertical-align:top;overflow:clip;overflow-clip-margin:.12em;padding-bottom:.08em}.mask>span{display:block}
+.side{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;margin:26px 0 44px}
+.side p{font-size:21px;line-height:1.45;max-width:44ch}
+.acts{display:flex;gap:14px;flex:none;white-space:nowrap}
 .persp{perspective:1600px}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) 296px;background:#fff;color:#17181a;box-shadow:0 60px 90px -50px rgba(0,0,0,.65)}
 .bar{display:flex;align-items:center;gap:14px;height:46px;padding:0 16px;border-bottom:1px solid #d9dbde;font-size:14px;color:#5b5f66}
@@ -26,8 +25,10 @@
 .pick [aria-pressed=true],.pick [aria-pressed=true] small{color:var(--on)}
 .pick [aria-pressed=true]::before{box-shadow:0 0 0 2px var(--on)}
 .pick button:focus-visible{outline-offset:-4px}
-@media(min-width:1025px) and (max-width:1280px){.hero h1{font-size:51px}.stage{grid-template-columns:minmax(0,1fr) 262px}}
-@media(max-width:1024px){.hero h1{font-size:52px}.say{grid-template-columns:1fr;gap:22px}.side p{max-width:56ch}.stage{grid-template-columns:1fr}.pick{border-left:0;border-top:1px solid #d9dbde;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.pick button{border-right:1px solid #ebecee}.body{padding-bottom:80px}}
+@media(min-width:1025px) and (max-width:1280px){.stage{grid-template-columns:minmax(0,1fr) 262px}}
+@media(max-width:1024px){.side p{font-size:19px;max-width:38ch}.stage{grid-template-columns:1fr}.pick{border-left:0;border-top:1px solid #d9dbde;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.pick button{border-right:1px solid #ebecee}.body{padding-bottom:80px}}
 @media(min-width:768px) and (max-width:1024px) and (orientation:landscape){.stage{grid-template-columns:minmax(0,1fr) 244px}.pick{display:flex;border-top:0;border-left:1px solid #d9dbde}.pick button{border-right:0}}
-@media(max-width:767px){.top{gap:18px;padding-top:12px;padding-bottom:12px}.top nav{gap:16px}.top nav a{font-size:15px}.top nav .opt{display:none}.body{padding-top:18px;padding-bottom:64px}.hero h1{font-size:clamp(23px,7.4vw,46px)}.side p{font-size:17px}.pick{grid-template-columns:repeat(2,minmax(0,1fr))}.pick button{padding:10px 14px}}
+@media(max-width:767px){.body{padding-top:22px;padding-bottom:64px}.role{font-size:16px}.hero h1{margin-top:28px;font-size:16.4cqw;line-height:.92}.mask{display:block}.side{flex-direction:column;align-items:flex-start;margin:20px 0 34px}.side p{font-size:17px;max-width:46ch}.pick{grid-template-columns:repeat(2,minmax(0,1fr))}.pick button{padding:10px 14px}}
 @media(max-width:480px){.pick small{display:none}.pick button{min-height:50px}.bar{gap:10px;padding:0 12px}}
+
+@media(max-width:360px){.role{font-size:15px;padding-right:64px}.acts{gap:10px}.acts .btn{padding:13px 16px}}

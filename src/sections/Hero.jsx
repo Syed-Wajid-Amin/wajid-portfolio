@@ -1,6 +1,7 @@
-import { useRef, useState } from 'react';
+import { useRef } from 'react';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react';
 import { sites } from '../data.js';
+import Folds from './Folds.jsx';
 import '../styles/hero.css';
 
 const ease = [0.22, 1, 0.36, 1];
@@ -8,7 +9,7 @@ const Line = ({ children, d }) => <span className="mask"><motion.span initial={{
 
 export default function Hero({ site, setSite, ask }) {
   const calm = useReducedMotion(), root = useRef(null);
-  const [wipe, setWipe] = useState(null);
+  const from = useRef([0, 0]);
   const { scrollYProgress } = useScroll({ target: root, offset: ['start start', 'end start'] });
   const lift = useTransform(scrollYProgress, [0, 1], [0, calm ? 0 : -90]);
   const mx = useMotionValue(0), my = useMotionValue(0);
@@ -22,23 +23,19 @@ export default function Hero({ site, setSite, ask }) {
   const pick = (s, e) => {
     if (s.id === site.id) return;
     const b = root.current.getBoundingClientRect(), t = e.currentTarget.getBoundingClientRect();
-    setWipe({ id: s.id, from: site.skin[0], to: s.skin[0], x: t.left + 30 - b.left, y: t.top + t.height / 2 - b.top });
+    from.current = [t.left + 30 - b.left, t.top + t.height / 2 - b.top];
     setSite(s);
   };
-  return <section className="hero" id="top" ref={root} style={{ background: wipe && !calm ? wipe.from : undefined }}>
-    {wipe && !calm && <motion.div key={wipe.id} className="wipe" style={{ background: wipe.to }}
-      initial={{ clipPath: `circle(0px at ${wipe.x}px ${wipe.y}px)` }} animate={{ clipPath: `circle(2600px at ${wipe.x}px ${wipe.y}px)` }}
-      transition={{ duration: 1, ease: [.5, 0, .2, 1] }} onAnimationComplete={() => setWipe(null)} />}
-    <header className="in top"><a className="name" href="#top">Syed Wajid Amin</a>
-      <nav aria-label="Main"><a href="#work">Work</a><a className="opt" href="#skills">Skills</a><a className="opt" href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+  return <section className="hero" id="top" ref={root}>
+    <Folds skin={site.skin} from={from.current} calm={calm} />
     <div className="in body">
-      <div className="say">
-        <h1><Line d={.05}>I build Shopify stores</Line><Line d={.15}>and WordPress sites.</Line></h1>
-        <motion.div className="side" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .55, duration: .6 }}>
-          <p>I'm Wajid, a Senior CMS Developer in Karachi. Pick a live site I worked on and this page puts on its colors.</p>
-          <button className="btn" type="button" onClick={() => ask()}>Ask my AI anything</button>
-        </motion.div>
-      </div>
+      <p className="role">Senior CMS Developer, Karachi</p>
+      <h1 aria-label="Syed Wajid Amin"><Line d={.05}>Syed Wajid</Line> <Line d={.15}>Amin</Line></h1>
+      <motion.div className="side" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .55, duration: .6 }}>
+        <p>I build Shopify stores and WordPress sites. Pick a live one below and this page puts on its colors.</p>
+        <div className="acts"><a className="btn" href="#work">See my work</a>
+          <button className="btn line" type="button" onClick={() => ask()}>Ask my AI</button></div>
+      </motion.div>
       <motion.div className="persp" style={{ y: lift }} onPointerMove={tilt} onPointerLeave={() => { mx.set(0); my.set(0); }}>
         <motion.div initial={{ y: 140, rotateX: 28, opacity: 0 }} animate={{ y: 0, rotateX: 0, opacity: 1 }} transition={{ duration: 1.1, delay: .25, ease }} style={{ transformPerspective: 1400 }}>
           <motion.div className="stage" style={{ rotateX: rx, rotateY: ry }}>

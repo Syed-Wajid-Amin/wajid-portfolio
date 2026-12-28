@@ -1,6 +1,6 @@
-/* Page skin: --ground/--on/--btn/--btn-on are swapped by the store picker (src/js/site.js) */
+/* Page skin: --ground/--on/--btn/--btn-on are swapped by the site picker (src/App.jsx) */
 @font-face{font-family:Archivo;src:url("/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--ground:#283593;--on:#fff;--btn:#4cc4ff;--btn-on:#04132e;--ink:#17181a;--mute:#5b5f66;--line:#d9dbde;--paper:#fff;--pad:56px}
+:root{color-scheme:light;--ground:#34430f;--on:#fff;--btn:#b9f501;--btn-on:#141a04;--ink:#17181a;--mute:#5b5f66;--line:#d9dbde;--paper:#fff;--pad:56px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
