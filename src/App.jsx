@@ -7,6 +7,7 @@ import Numbers from './sections/Numbers.jsx';
 import Work from './sections/Work.jsx';
 import Busters from './sections/Busters.jsx';
 import Cases from './sections/Cases.jsx';
+import Reels from './sections/Reels.jsx';
 import Reviews from './sections/Reviews.jsx';
 import Skills from './sections/Skills.jsx';
 import Experience from './sections/Experience.jsx';
@@ -33,6 +34,7 @@ export default function App() {
       <Work />
       <Busters />
       <Cases />
+      <Reels />
       <Reviews />
       <Skills />
       <Experience />

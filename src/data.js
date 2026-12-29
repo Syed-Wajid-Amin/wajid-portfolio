@@ -25,6 +25,8 @@ export const cases = [
   { title: 'A suspended domain, back in 48 hours', where: 'Client website, RedCube Technologies', problem: 'An 8-year-old domain was suspended and took the business website down with it.', solution: 'I recovered the domain and restored the website that depended on it.', impact: 'Both were online again within 48 hours, and the business could carry on.' },
   { title: 'Skincare that starts from the skin', where: 'Norabel Premium, Shopify', problem: 'A shopper knows what bothers her skin before she knows which product to buy.', solution: 'Tiles for each skin concern, a mega menu, and routine pages that go step by step.', impact: 'A live store with three ways in: by concern, by category or by routine.' }
 ];
+// Clips in public/video, rendered from the real sites. Each has a .mp4 and a .jpg poster with the site's id.
+export const reels = ['busters', 'norabel', 'bakery', 'sedolina', 'playground', 'valiant'];
 // Real client reviews only. The section appears once this list has entries.
 // Video: { name, role, video: 'reviews/anna.mp4', poster: 'reviews/anna.jpg' }   Text: { name, role, quote }
 export const reviews = [];

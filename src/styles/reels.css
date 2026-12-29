@@ -1,0 +1,13 @@
+.rl{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.belt{margin-top:40px;overflow-x:clip}
+.belt ul{display:flex;width:max-content;animation:belt 60s linear infinite}
+.belt:hover ul,.belt:focus-within ul{animation-play-state:paused}
+.belt li{width:372px;margin-right:24px}
+.belt a{display:block;text-decoration:none}
+.belt video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#0c0e0a}
+.belt b{display:block;margin-top:14px;font-size:18px;font-weight:620;line-height:1.35}.belt a:hover b{text-decoration:underline}
+.belt small{font-size:16px;color:var(--mute)}
+@keyframes belt{to{transform:translateX(-50%)}}
+@media(max-width:1024px){.belt li{width:300px}}
+@media(max-width:767px){.belt{margin-top:26px}.belt li{width:250px;margin-right:16px}.belt b{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.belt{overflow-x:auto}}
