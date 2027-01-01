@@ -10,7 +10,7 @@ export default function Chat({ state, setState }) {
   logRef.current = log;
   const [deep, setDeep] = useState(false);
   useEffect(() => {
-    const f = () => setDeep(scrollY > innerHeight * .8);
+    const f = () => setDeep(scrollY > innerHeight * .8 && scrollY + innerHeight < document.documentElement.scrollHeight - 160);
     f(); addEventListener('scroll', f, { passive: true });
     return () => removeEventListener('scroll', f);
   }, []);

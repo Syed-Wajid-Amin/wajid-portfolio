@@ -4,7 +4,7 @@
 .belt:hover ul,.belt:focus-within ul{animation-play-state:paused}
 .belt li{width:372px;margin-right:24px}
 .belt a{display:block;text-decoration:none}
-.belt video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#0c0e0a}
+.belt video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--tint)}
 .belt b{display:block;margin-top:14px;font-size:18px;font-weight:620;line-height:1.35}.belt a:hover b{text-decoration:underline}
 .belt small{font-size:16px;color:var(--mute)}
 @keyframes belt{to{transform:translateX(-50%)}}

@@ -1,6 +1,7 @@
 /* Page skin: --ground/--on/--btn/--btn-on are swapped by the site picker (src/App.jsx) */
 @font-face{font-family:Archivo;src:url("/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--ground:#34430f;--on:#fff;--btn:#b9f501;--btn-on:#141a04;--ink:#17181a;--mute:#5b5f66;--line:#d9dbde;--paper:#fff;--pad:56px}
+:root{color-scheme:light;--tint:#f1f2f3;--ground:#34430f;--on:#fff;--btn:#b9f501;--btn-on:#141a04;--ink:#17181a;--mute:#5b5f66;--line:#d9dbde;--paper:#fff;--pad:56px}
+:root[data-theme=dark]{color-scheme:dark;--ink:#f3f4f4;--mute:#a6abb1;--line:#33363a;--paper:#121314;--tint:#1c1e20}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -29,5 +30,8 @@ section,header,footer{width:100%}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 button,input{font:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
-.btn.solid::before{background:#fff}.btn.solid:hover,.btn.solid:focus-visible{color:var(--ink)}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.btn.solid::before{background:var(--paper)}.btn.solid:hover,.btn.solid:focus-visible{color:var(--ink)}
+.curtain{position:fixed;inset:0;z-index:60;display:flex;pointer-events:none}
+.curtain i{flex:1;margin-right:-1px;animation:lift .75s cubic-bezier(.7,0,.2,1) both}
+@keyframes lift{to{transform:translateY(-101%)}}

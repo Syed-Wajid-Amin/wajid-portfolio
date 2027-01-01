@@ -1,4 +1,0 @@
-.sk{margin-top:40px;border-top:2px solid var(--ink)}
-.sk div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
-.sk dt{font-weight:640;font-size:20px;line-height:1.4}.sk dd{font-size:18px;max-width:72ch}
-@media(max-width:767px){.sk div{grid-template-columns:1fr;gap:4px;padding:16px 0}.sk dd{font-size:16px}.sk{margin-top:26px}}

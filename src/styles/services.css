@@ -1,0 +1,19 @@
+.srv{margin-top:44px;border-top:2px solid var(--ink)}
+.srv li{position:relative;z-index:0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);transition:color .3s,padding .4s cubic-bezier(.22,1,.36,1)}
+.srv li::before{content:"";position:absolute;inset:-1px calc(var(--pad) * -.5);z-index:-1;background:var(--ground);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.srv h3{font-size:68px;line-height:1.05;font-weight:650;font-stretch:118%;letter-spacing:-.035em}
+.srv p{font-size:18px;color:var(--mute);transition:color .3s}
+.still{display:none}
+@media(hover:hover){.srv li:hover{color:var(--on);padding-left:16px}.srv li:hover::before{transform:none}.srv li:hover p{color:inherit}}
+.follow{position:fixed;left:0;top:0;z-index:15;width:0;height:0;pointer-events:none}
+.follow>div{position:absolute;left:28px;top:-210px;width:340px;height:212px;display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.follow img{width:100%;height:100%;object-fit:cover}
+.follow strong,.still strong{font-size:120px;font-weight:700;font-stretch:115%;letter-spacing:-.05em;line-height:1}
+.tape{margin-top:72px;overflow:clip;border-block:1px solid var(--line);padding:20px 0}
+.tape div{display:flex;width:max-content;animation:tape 46s linear infinite}
+.tape b{display:inline-block;padding-right:52px;font-size:28px;font-weight:600;font-stretch:112%;letter-spacing:-.015em;white-space:nowrap}
+.tape span{white-space:nowrap}
+@keyframes tape{to{transform:translateX(-50%)}}
+@media(max-width:1280px){.srv h3{font-size:54px}}
+@media(max-width:1024px){.srv h3{font-size:42px}}
+@media(max-width:767px){.srv{margin-top:26px}.srv li{grid-template-columns:minmax(0,1fr) 104px;gap:4px 16px;padding:20px 0}.srv h3{font-size:29px}.srv p{font-size:16px;grid-column:1;line-height:1.45}.still{display:grid;place-items:center;grid-column:2;grid-row:1/3;height:78px;background:var(--ground);color:var(--on);overflow:hidden}.still img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}.still strong{font-size:38px}.tape{margin-top:44px;padding:14px 0}.tape b{font-size:21px;padding-right:32px}}

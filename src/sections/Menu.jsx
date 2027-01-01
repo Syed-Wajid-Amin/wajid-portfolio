@@ -1,9 +1,9 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { email, linkedin } from '../data.js';
 import '../styles/menu.css';
 
-const links = [['Top', 'top'], ['Live sites', 'work'], ['Case studies', 'cases'], ['Skills', 'skills'], ['Experience', 'experience'], ['Contact', 'contact']];
+const links = [['About', 'about'], ['What I do', 'skills'], ['Live sites', 'work'], ['Case studies', 'cases'], ['Experience', 'experience'], ['Contact', 'contact']];
 export default function Menu({ open, setOpen }) {
   const btn = useRef(null), box = useRef(null);
   useEffect(() => {
@@ -13,7 +13,10 @@ export default function Menu({ open, setOpen }) {
     box.current?.querySelector('a')?.focus({ preventScroll: true });
     return () => { root.style.overflow = ''; removeEventListener('keydown', esc); };
   }, [open]);
+  const [dark, setDark] = useState(document.documentElement.dataset.theme === 'dark');
+  const flip = () => { const d = !dark; setDark(d); document.documentElement.dataset.theme = d ? 'dark' : 'light'; try { localStorage.setItem('theme', d ? 'dark' : 'light'); } catch { /* private mode */ } };
   return <>
+    <button className="tbtn" type="button" aria-label={dark ? 'Use the light theme' : 'Use the dark theme'} onClick={flip}><i data-dark={dark || undefined} /></button>
     <button ref={btn} className="mbtn" type="button" aria-expanded={open} aria-controls="menu" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}><i /><i /></button>
     <AnimatePresence>{open && <motion.div id="menu" className="menu" ref={box}
       initial={{ clipPath: 'circle(0% at calc(100% - 58px) 58px)' }} animate={{ clipPath: 'circle(150% at calc(100% - 58px) 58px)' }} exit={{ clipPath: 'circle(0% at calc(100% - 58px) 58px)' }}

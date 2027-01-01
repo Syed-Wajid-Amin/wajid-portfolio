@@ -30,14 +30,14 @@ export const reels = ['busters', 'norabel', 'bakery', 'sedolina', 'playground', 
 // Real client reviews only. The section appears once this list has entries.
 // Video: { name, role, video: 'reviews/anna.mp4', poster: 'reviews/anna.jpg' }   Text: { name, role, quote }
 export const reviews = [];
-export const skills = [
-  ['Shopify', 'Custom themes in Liquid, Online Store 2.0, metafields and metaobjects, Shopify CLI, Shopify API, Shopify Plus'],
-  ['WordPress', 'Custom themes, plugins from scratch, ACF, custom post types, REST API, Elementor Pro, Gutenberg'],
-  ['WooCommerce', 'Hooks, checkout changes, payment gateways'],
-  ['Code', 'PHP, JavaScript, jQuery, HTML5, CSS3, GSAP, Bootstrap'],
-  ['Speed and search', 'Core Web Vitals, technical SEO, schema markup, GA4, Google Tag Manager, Meta Pixel, accessibility'],
-  ['Everyday tools', 'Git and GitHub, Figma, cPanel/WHM, GoHighLevel, AI coding tools']
+// What I do. img is a real site (or show: a short fact) that appears beside the pointer.
+export const services = [
+  { name: 'Shopify stores', tags: ['Custom Liquid themes', 'Online Store 2.0', 'Metafields', 'Shopify Plus'], img: 'norabel-s', skin: ['#a94635', '#ffffff'] },
+  { name: 'WordPress sites', tags: ['Themes and plugins from scratch', 'ACF', 'Elementor Pro', 'REST API'], img: 'sedolina-s', skin: ['#1d62a6', '#ffffff'] },
+  { name: 'WooCommerce', tags: ['Checkout changes', 'Hooks', 'Payment gateways'], img: 'solace', skin: ['#14203f', '#ffffff'] },
+  { name: 'Speed and repairs', tags: ['Core Web Vitals', 'Technical SEO', 'Hacked or suspended sites'], show: '48h', skin: ['#cba24a', '#120d02'] }
 ];
+export const tools = ['Liquid', 'PHP', 'JavaScript', 'GSAP', 'Shopify CLI', 'ACF', 'Gutenberg', 'GA4', 'Tag Manager', 'Meta Pixel', 'Schema markup', 'Git and GitHub', 'Figma', 'cPanel/WHM', 'GoHighLevel', 'AI coding tools'];
 export const jobs = [
   ['May 2026 to now', 'Senior CMS Developer, Pulsead', 'Shopify and WordPress builds for US brands, and managing the development team\u2019s work on client projects.'],
   ['Aug 2025 to Apr 2026', 'Senior CMS Developer, Bembex Lab', 'Managed 4 to 6 developers and designers. Wrote the forms, payment and CRM connections that plugins couldn\u2019t cover.'],

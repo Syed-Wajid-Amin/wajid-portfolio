@@ -1,7 +1,7 @@
 .work{padding-top:24px}.work .head{padding-bottom:44px}
 .panels{position:relative}
-.slot{height:100vh;height:100svh;position:sticky;top:0}
-.panel{height:100%;background:var(--ground);color:var(--on);overflow:clip;transform-origin:50% 0}
+.slot{height:100vh;height:100svh;position:sticky;top:calc(var(--i) * 12px)}
+.panel{height:100%;background:var(--ground);color:var(--on);overflow:clip;transform-origin:50% 0;box-shadow:0 -24px 50px -20px rgba(0,0,0,.5)}
 .panel .in{height:100%;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px;align-items:center}
 .panel h3{font-size:54px;line-height:1.02;font-weight:660;font-stretch:118%;letter-spacing:-.025em;text-wrap:balance}
 .panel p{margin-top:22px;font-size:19px;max-width:36ch}
