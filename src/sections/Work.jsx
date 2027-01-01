@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { more, sites } from '../data.js';
+import Icon from './Icon.jsx';
 import '../styles/work.css';
 
 function Panel({ s, i, last }) {
@@ -13,8 +14,8 @@ function Panel({ s, i, last }) {
   return <li ref={ref} className="slot" style={{ '--i': i }}><motion.article className="panel" style={{ scale, '--ground': ground, '--on': on, '--btn': btn, '--btn-on': btnOn }}>
     <div className="in">
       <div className="copy"><h3>{s.name}</h3><p>{s.text}</p><small>{s.kind}</small>
-        <a className="btn" href={`https://${s.url}/`} target="_blank" rel="noopener">Open {s.url.replace('www.', '')}</a></div>
-      <motion.img style={{ y, rotate }} src={`img/${s.id}.webp`} width="1378" height="861" alt={`${s.name} home page`} loading="lazy" />
+        <a className="btn" href={`https://${s.url}/`} target="_blank" rel="noopener">{s.url.replace('www.', '')}<Icon n="out" /></a></div>
+      <motion.img data-cursor={s.name} style={{ y, rotate }} src={`img/${s.id}.webp`} width="1378" height="861" alt={`${s.name} home page`} loading="lazy" />
     </div></motion.article></li>;
 }
 export default function Work() {

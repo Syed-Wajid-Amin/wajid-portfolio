@@ -2,6 +2,7 @@ import { useRef } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { sites } from '../data.js';
 import Folds from './Folds.jsx';
+import Icon from './Icon.jsx';
 import '../styles/hero.css';
 
 const ease = [0.22, 1, 0.36, 1];
@@ -24,7 +25,7 @@ export default function Hero({ site, setSite, ask, slot, late }) {
         <div className="slot-a" ref={slot} />
         <motion.div className="side" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: late + .7, duration: .6 }}>
           <p>I build Shopify stores and WordPress sites. Pick a live one and this page puts on its colors.</p>
-          <div className="acts"><a className="btn" href="#work">See my work</a><button className="btn line" type="button" onClick={() => ask()}>Ask my AI</button></div>
+          <div className="acts"><a className="btn" href="#work">See my work<Icon n="down" /></a><button className="btn line" type="button" onClick={() => ask()}>Ask my AI<Icon n="chat" /></button></div>
         </motion.div>
       </div></div>
       <div className="pick" role="group" aria-label="Pick a site">

@@ -1,0 +1,4 @@
+.tun canvas{display:block;width:100%;height:100vh;height:100svh;margin-top:36px;cursor:grab;touch-action:pan-y}
+.tun canvas:active{cursor:grabbing}.tun canvas:focus-visible{outline-offset:-4px}
+.tflat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:36px}.tflat img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 0}
+@media(max-width:767px){.tun canvas{height:78svh;margin-top:20px}.tflat{grid-template-columns:repeat(2,minmax(0,1fr))}}

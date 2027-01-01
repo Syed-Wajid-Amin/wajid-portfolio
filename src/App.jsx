@@ -12,6 +12,10 @@ import Services from './sections/Services.jsx';
 import Experience from './sections/Experience.jsx';
 import Ask from './sections/Ask.jsx';
 import Contact from './sections/Contact.jsx';
+import Cursor from './sections/Cursor.jsx';
+import Tunnel from './sections/Tunnel.jsx';
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import Chat from './sections/Chat.jsx';
 
 // The opening: a curtain in the colours of the six sites, once per visit.
@@ -26,6 +30,11 @@ export default function App() {
     ['--ground', '--on', '--btn', '--btn-on'].forEach((k, i) => document.documentElement.style.setProperty(k, site.skin[i]));
     document.querySelector('meta[name=theme-color]')?.setAttribute('content', site.skin[0]);
   }, [site]);
+  useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    const l = window.lenis = new Lenis({ autoRaf: true, lerp: .11, anchors: true });
+    return () => { l.destroy(); delete window.lenis; };
+  }, []);
   const ask = q => setChat({ open: true, ask: q ? { q, at: Date.now() } : null });
   return <>
     {first && <div className="curtain" aria-hidden="true">{sites.map((s, i) => <i key={s.id} style={{ background: s.skin[0], animationDelay: `${.1 + i * .07}s` }} />)}</div>}
@@ -39,11 +48,13 @@ export default function App() {
       <Work />
       <Busters />
       <Cases />
+      <Tunnel />
       <Reviews />
       <Experience />
       <Ask ask={ask} />
     </main>
     <Contact />
+    <Cursor />
     <Chat state={chat} setState={setChat} />
     </div>
   </>;

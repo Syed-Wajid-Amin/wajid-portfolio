@@ -11,3 +11,6 @@
 @media(max-width:1024px){.belt li{width:300px}}
 @media(max-width:767px){.belt{margin-top:26px}.belt li{width:250px;margin-right:16px}.belt b{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.belt{overflow-x:auto}}
+.wall{margin-top:28px;overflow:clip}.wall div{display:flex;gap:24px;width:max-content}
+.wall img{width:400px;aspect-ratio:16/10;object-fit:cover;object-position:50% 0}
+@media(max-width:767px){.wall{margin-top:18px}.wall div{gap:12px}.wall img{width:230px}}
