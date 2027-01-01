@@ -47,6 +47,7 @@ export const jobs = [
   ['Oct to Dec 2021', 'WordPress Developer Intern, Designutions', 'First live client sites, alongside senior developers.']
 ];
 // Country code first, digits only, e.g. '923001234567'. The WhatsApp links appear once this is filled.
-export const whatsapp = '';
+export const whatsapp = '923328232195';
+export const phone = '+92 332 8232195';
 export const email = 'syedwajid2214@gmail.com';
 export const linkedin = 'https://www.linkedin.com/in/syed-wajid-562549238';

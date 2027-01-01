@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
+import { whatsapp } from '../data.js';
 import quick from '../quick.js';
 import Icon from './Icon.jsx';
 import '../styles/chat.css';
@@ -32,6 +33,7 @@ export default function Chat({ state, setState }) {
   useEffect(() => { if (state.ask) send(state.ask.q); }, [state.ask]);
   useEffect(() => { end.current?.scrollTo({ top: end.current.scrollHeight, behavior: 'smooth' }); }, [log, busy, state.open]);
   return <>
+    <a className="wabtn" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><Icon n="wa" /></a>
     <AnimatePresence>{state.open && <motion.div className="chat" role="dialog" aria-label="Chat with Wajid's AI" onKeyDown={e => e.key === 'Escape' && close()}
       initial={{ opacity: 0, y: 40, scale: .94 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 30, scale: .96 }} transition={{ type: 'spring', stiffness: 260, damping: 26 }}>
       <div className="chead"><img src="img/wajid.webp" alt="" width="40" height="40" /><div><b>Wajid's AI</b><small>An assistant, not Wajid himself</small></div>

@@ -5,7 +5,7 @@ const a = [
   [/wordpress|elementor|woo|plugin/i, 'I have worked with WordPress since 2021: custom themes, plugins from scratch, ACF, Elementor Pro and WooCommerce checkout changes. Sedolina Swiss Travel is a live example.', 'WordPress par 2021 se kaam kar raha hon: custom themes, plugins, ACF, Elementor Pro aur WooCommerce checkout. Sedolina Swiss Travel live example hai.'],
   [/experience|years|saal|job|work(ed)?|kaam|company/i, 'I have 5 years of experience and 600+ client projects. I am a Senior CMS Developer at Pulsead, and before that I was at Bembex Lab and RedCube Technologies.', 'Mera 5 saal ka experience hai aur 600+ client projects. Abhi Pulsead mein Senior CMS Developer hon, us se pehle Bembex Lab aur RedCube mein tha.'],
   [/speed|slow|seo|fast|vitals/i, 'Yes, I fix slow sites: images, scripts and Core Web Vitals, plus technical SEO and schema.', 'Ji, slow sites theek karta hon: images, scripts, Core Web Vitals, aur saath technical SEO aur schema.'],
-  [/price|cost|rate|salary|budget|paise|contact|email|hire/i, 'Wajid handles that himself. Email him at syedwajid2214@gmail.com.', 'Ye baat Wajid khud karte hain. Unhein syedwajid2214@gmail.com par email karein.']
+  [/price|cost|rate|salary|budget|paise|contact|email|hire|phone|number|whatsapp/i, 'Wajid handles that himself. Message him on WhatsApp at +92 332 8232195, or email syedwajid2214@gmail.com.', 'Ye baat Wajid khud karte hain. WhatsApp karein: +92 332 8232195, ya email: syedwajid2214@gmail.com.']
 ];
 export default function quick(q) {
   const u = urdu.test(q) && !/[\u0600-\u06FF]/.test(q), hit = a.find(x => x[0].test(q));

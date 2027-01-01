@@ -1,7 +1,7 @@
 .numbers dl{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:48px;padding-top:96px;padding-bottom:96px}
 .numbers div{display:flex;flex-direction:column}
-.numbers dd{font-size:124px;line-height:.95;font-weight:660;font-stretch:110%;letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:var(--ink)}
+.numbers dd{font-size:84px;line-height:.95;font-weight:660;font-stretch:110%;letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:var(--ink)}
 .numbers dt{order:2;margin-top:16px;max-width:22ch;color:var(--mute);line-height:1.45}
-@media(min-width:1025px) and (max-width:1280px){.numbers dd{font-size:96px}}
-@media(max-width:1024px){.numbers dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;padding-top:72px;padding-bottom:72px}.numbers dd{font-size:96px}}
-@media(max-width:767px){.numbers dl{padding-top:56px;padding-bottom:56px;gap:36px 20px}.numbers dd{font-size:64px}.numbers dt{font-size:15px;margin-top:10px}}
+@media(min-width:1025px) and (max-width:1280px){.numbers dd{font-size:72px}}
+@media(max-width:1024px){.numbers dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;padding-top:72px;padding-bottom:72px}.numbers dd{font-size:72px}}
+@media(max-width:767px){.numbers dl{padding-top:56px;padding-bottom:56px;gap:36px 20px}.numbers dd{font-size:52px}.numbers dt{font-size:15px;margin-top:10px}}

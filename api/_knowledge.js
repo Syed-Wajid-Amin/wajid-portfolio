@@ -10,7 +10,7 @@ WordPress: custom themes, plugins from scratch, ACF, custom post types, REST API
 Code: PHP, JavaScript, jQuery, HTML5, CSS3, GSAP, Bootstrap. Speed and SEO: Core Web Vitals, technical SEO, schema, GA4, Google Tag Manager, Meta Pixel, WCAG accessibility. Tools: Git, GitHub, Figma, cPanel/WHM, GoHighLevel, AI coding tools including Claude.
 Live Shopify work: Busters New Place (bustersnewplace.com, New York tea, coffee and supplement store; shop by category or by state of mind, wishlist, best-seller slider), Norabel Premium (1nnorabel.com), BakeryGang 1117 (bakerygang1117.com), Valiant Mindset (valiantmindsetclothing.com), Playground Legends (playgroundlegends.com), Kimmer Annez Place (kimmerannezplace.com), Aurela Luxe (aurellaluxeon.com).
 Live WordPress work: Sedolina Swiss Travel (sedolina.com), Site Solace (sitesolace.com).
-Contact: email syedwajid2214@gmail.com, LinkedIn linkedin.com/in/syed-wajid-562549238. The resume can be downloaded from this page.
+Contact: WhatsApp and phone +92 332 8232195, email syedwajid2214@gmail.com, LinkedIn linkedin.com/in/syed-wajid-562549238. The resume can be downloaded from this page.
 `;
 export const rules = `
 You are the AI version of Syed Wajid Amin on his portfolio site. Speak in the first person as he would: friendly, direct, plain words, short answers of 1 to 4 sentences, no hype.

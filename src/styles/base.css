@@ -3,7 +3,7 @@
 :root{color-scheme:light;--tint:#f1f2f3;--ground:#34430f;--on:#fff;--btn:#b9f501;--btn-on:#141a04;--ink:#17181a;--mute:#5b5f66;--line:#d9dbde;--paper:#fff;--pad:56px}
 :root[data-theme=dark]{color-scheme:dark;--ink:#f3f4f4;--mute:#a6abb1;--line:#33363a;--paper:#121314;--tint:#1c1e20}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:4px}
@@ -37,3 +37,8 @@ button,input{font:inherit}
 @keyframes lift{to{transform:translateY(-101%)}}
 html.lenis{scroll-behavior:auto}
 .ic{flex:none;transition:transform .35s cubic-bezier(.22,1,.36,1)}.btn:hover .ic{transform:translate(2px,2px)}
+/* Headings fade gently from the text colour into the picked site's colour */
+h2:not(.say),.panel h3,.numbers dd>span:first-child{--a:var(--ink);--b:color-mix(in srgb,var(--ink) 58%,var(--ground));padding-bottom:.12em;margin-bottom:-.12em;background:linear-gradient(180deg,var(--a) 30%,var(--b) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.talk h2,.panel h3{--a:var(--on);--b:color-mix(in srgb,var(--on) 55%,var(--btn))}
+.bnp h2{--a:#fff;--b:#cfe08a}
+@media(forced-colors:active){h2,.panel h3,.numbers dd>span,.mask>span{-webkit-text-fill-color:currentColor!important}}

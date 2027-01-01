@@ -19,9 +19,8 @@ export default function Hero({ site, setSite, ask, slot, late }) {
   return <section className="hero" id="top" ref={root}>
     <Folds skin={site.skin} from={from.current} calm={calm} />
     <div className="in body">
-      <p className="role">Senior CMS Developer, Karachi</p>
       <div className="wrap"><div className="name">
-        <h1 aria-label="Syed Wajid Amin"><Line d={late}>Syed Wajid</Line><Line d={late + .2}>Amin</Line></h1>
+        <div className="top3"><p className="role">Senior CMS Developer, Karachi</p><h1 aria-label="Syed Wajid Amin"><Line d={late}>Syed Wajid</Line><Line d={late + .2}>Amin</Line></h1></div>
         <div className="slot-a" ref={slot} />
         <motion.div className="side" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: late + .7, duration: .6 }}>
           <p>I build Shopify stores and WordPress sites. Pick a live one and this page puts on its colors.</p>
